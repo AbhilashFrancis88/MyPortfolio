@@ -2,10 +2,10 @@ import React from 'react';
 import './About.css';
 
 const stats = [
-  { value: '4+', label: 'Years Experience' },
-  { value: '20+', label: 'React Components' },
-  { value: '10+', label: 'APIs Integrated' },
-  { value: '95%', label: 'Release Success Rate' },
+  { value: '5+', label: 'Years Experience' },
+  { value: '20K+', label: 'Clients Served' },
+  { value: '20+', label: 'React Modules Led' },
+  { value: '95%+', label: 'Release Success Rate' },
 ];
 
 export default function About() {
@@ -17,14 +17,18 @@ export default function About() {
             <p className="section-label">About Me</p>
             <h2 className="section-title">Crafting Interfaces<br />That <span className="gradient-text">Just Work</span></h2>
             <p className="about-text">
-              I'm a Front-End Developer based in Kochi, India, with 4+ years of experience building
-              scalable, accessible web applications. My core strength is React.js — from architecting
-              reusable component libraries to integrating complex RESTful APIs.
+              I'm a Senior Frontend Engineer based in Kochi, India (open to remote), with 5+ years of
+              professional React.js experience. I lead React.js, Next.js and TypeScript development for
+              enterprise fintech, HRMS and KYC platforms.
             </p>
             <p className="about-text">
-              At Acumen Capital Market, I work across HRMS and KYC platforms, turning complex financial
-              workflows into clean, user-focused interfaces. I care deeply about performance, code
-              maintainability, and shipping things that users actually love to use.
+              At Acumen Capital Market, I architected the frontend of AERO, a fintech platform serving
+              20,000+ clients and 120+ staff. I also extend its NestJS APIs and MySQL queries, and lead
+              code reviews for a team of 4.
+            </p>
+            <p className="about-text">
+              I'm currently strengthening my backend skills in Python, Django and SQL through a full-stack
+              internship. I'm a Mechanical Engineering graduate and a self-taught software engineer.
             </p>
             <div className="about-actions">
               <a href="mailto:abhilashfrancis88@gmail.com" className="btn-primary">Get In Touch</a>
@@ -45,11 +49,15 @@ export default function About() {
             <div className="about-card">
               <div className="about-card-row">
                 <span className="about-card-icon">📍</span>
-                <span>Kochi, Kerala, India</span>
+                <span>Kochi, Kerala, India · Open to Remote</span>
               </div>
               <div className="about-card-row">
                 <span className="about-card-icon">💼</span>
-                <span>Senior React.js Developer @ Acumen</span>
+                <span>Senior Frontend Engineer @ Acumen</span>
+              </div>
+              <div className="about-card-row">
+                <span className="about-card-icon">🐍</span>
+                <span>Python Full-Stack Intern @ Knovista</span>
               </div>
               <div className="about-card-row">
                 <span className="about-card-icon">🎓</span>

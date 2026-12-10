@@ -4,17 +4,31 @@ import './Experience.css';
 const jobs = [
   {
     company: 'Acumen Capital Market India Ltd.',
-    role: 'Senior React.js Developer',
+    role: 'Senior Frontend Engineer',
     period: 'May 2022 – Present',
     location: 'Kochi, India',
     color: '#6366F1',
     points: [
-      'Developed and maintained 20+ React.js components for HRMS and KYC web applications, improving page load performance via lazy loading and code splitting.',
-      'Built a library of 15+ reusable, accessible UI components using Material UI and Tailwind CSS — reducing new feature dev time by ~30%.',
-      'Integrated 10+ RESTful APIs across HRMS modules: employee management, KRA/KPI tracking, leave management, and performance reviews.',
-      'Implemented complex multi-step form flows with React Hook Form and Yup validation, cutting form submission errors by over 40%.',
-      'Led migration of 5+ legacy Laravel and ASP.NET modules to the React-based AERO platform, reducing technical debt significantly.',
-      'Maintained 95%+ release success rate through weekly code reviews, QA/UAT participation, and thorough technical documentation.',
+      'Architected the frontend of AERO, a Next.js and TypeScript fintech platform serving 20,000+ clients across 20 branches, with role-based access control (RBAC) for 7 user tiers.',
+      'Built and extended NestJS REST API endpoints and MySQL queries for new AERO features, working across the frontend and backend.',
+      'Led development of 20+ React.js modules for HRMS and KYC (customer onboarding) applications, translating Figma designs into responsive interfaces.',
+      'Built a library of 15+ reusable MUI and Tailwind CSS components with Zustand and React Query, cutting feature development time by ~30%.',
+      'Integrated 10+ REST APIs for employee management, KRA/KPI, leave and performance review workflows.',
+      'Modernized 5+ legacy Laravel/ASP.NET modules into Next.js, improving performance through code splitting, lazy loading and Core Web Vitals tuning.',
+      'Reduced form submission errors by 40% using React Hook Form with Zod/Yup validation, and enforced WCAG compliance through Lighthouse and axe audits.',
+      'Led code reviews for 4 developers, wrote Jest and React Testing Library tests, and sustained a 95%+ release success rate across CI/CD deployments.',
+    ],
+  },
+  {
+    company: 'Knovista Technologies',
+    role: 'Python Full-Stack Developer Intern',
+    period: 'Sep 2026 – Present',
+    location: 'Remote',
+    color: '#10B981',
+    points: [
+      'Completed Python core and OOP modules: inheritance, polymorphism, decorators, generators, file handling, exceptions and regex.',
+      'Completed MySQL and PostgreSQL projects covering joins, aggregates, triggers, indexes and normalization, with CRUD from Python via MySQL Connector.',
+      'Building Django applications with models, ORM, migrations, foreign keys, class-based views, ModelForms, template inheritance and a customized admin panel.',
     ],
   },
   {
@@ -24,10 +38,7 @@ const jobs = [
     location: 'Kochi, India',
     color: '#22D3EE',
     points: [
-      'Designed and developed 10+ responsive websites using HTML5, CSS3, JavaScript, and jQuery, consistently on time and within scope.',
-      'Integrated third-party APIs and plugins to extend site functionality, improving user engagement through streamlined user journeys.',
-      'Collaborated with designers to implement pixel-perfect layouts from wireframes and mockups.',
-      'Debugged and optimised existing codebases, reducing page load times and improving cross-browser compatibility.',
+      'Delivered 10+ responsive client websites from Figma designs using React.js, JavaScript, HTML5, CSS3 and jQuery, with third-party API integrations.',
     ],
   },
   {

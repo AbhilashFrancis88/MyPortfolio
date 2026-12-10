@@ -5,38 +5,38 @@ import './Skills.css';
 
 const categories = [
   {
-    title: 'Languages',
-    icon: '{ }',
-    items: ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3'],
-  },
-  {
-    title: 'Frameworks & Libraries',
+    title: 'Frontend',
     icon: '⚛',
-    items: ['React.js', 'Next.js', 'NestJS', 'jQuery', 'Laravel', 'ASP.NET'],
+    items: ['React.js', 'Next.js (SSR)', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Bootstrap'],
   },
   {
-    title: 'UI & Styling',
+    title: 'State & UI',
     icon: '🎨',
-    items: ['Material UI (MUI)', 'Tailwind CSS', 'Bootstrap', 'Styled Components'],
+    items: ['Redux Toolkit', 'Zustand', 'Context API', 'React Query', 'React Router', 'MUI', 'Tailwind CSS', 'shadcn/ui', 'React Hook Form', 'Zod', 'Yup'],
+  },
+  {
+    title: 'Backend',
+    icon: '{ }',
+    items: ['Node.js', 'NestJS', 'REST APIs', 'GraphQL', 'Python', 'Django (in progress)'],
   },
   {
     title: 'Databases',
     icon: '🗄',
-    items: ['MySQL', 'MongoDB'],
+    items: ['MySQL', 'PostgreSQL', 'Redis', 'MongoDB (familiar)'],
   },
   {
-    title: 'Tools & Platforms',
+    title: 'Testing & Quality',
+    icon: '✓',
+    items: ['Jest', 'React Testing Library', 'Code Review', 'Lighthouse', 'axe', 'WCAG', 'Core Web Vitals'],
+  },
+  {
+    title: 'DevOps & Tools',
     icon: '🛠',
-    items: ['Git', 'GitHub', 'Bitbucket', 'Postman', 'Figma', 'VS Code', 'MySQL Workbench'],
-  },
-  {
-    title: 'Methodology',
-    icon: '⚡',
-    items: ['Agile / Scrum', 'Component-Driven Dev', 'Responsive Design', 'Cross-Browser Compat'],
+    items: ['Git', 'CI/CD', 'Docker', 'AWS EC2', 'Vercel', 'phpMyAdmin', 'VS Code', 'PyCharm', 'GitHub Copilot', 'Claude Code', 'ChatGPT'],
   },
 ];
 
-const alsoWorkedWith = ['PHP', 'MySQL', 'NestJS', 'Laravel'];
+const alsoWorkedWith = ['Laravel', 'ASP.NET', 'jQuery', 'Figma'];
 
 const proficiency = [
   { label: 'React.js',    pct: 95 },

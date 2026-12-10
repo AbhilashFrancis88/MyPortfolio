@@ -23,10 +23,10 @@ export default function Hero() {
             <span className="role-prefix mono-tag">{'// '}</span>
             <TypeAnimation
               sequence={[
-                'Front-End Developer', 2000,
+                'Senior Frontend Engineer', 2000,
                 'React.js Specialist', 2000,
-                'UI/UX Enthusiast', 2000,
-                'Next.js Developer', 2000,
+                'Next.js & TypeScript Developer', 2000,
+                'NestJS & MySQL, Full-Stack', 2000,
               ]}
               wrapper="span"
               className="hero-role"
@@ -38,8 +38,8 @@ export default function Hero() {
           </div>
 
           <p className="hero-bio">
-            4+ years crafting high-performance web applications with React.js, Next.js &amp; TypeScript.
-            Passionate about clean code, intuitive UIs, and scalable architecture.
+            5+ years building enterprise fintech, HRMS and KYC platforms with React.js, Next.js &amp; TypeScript,
+            from responsive interfaces down to NestJS APIs and MySQL queries.
           </p>
 
           <div className="hero-actions">
@@ -69,16 +69,17 @@ export default function Hero() {
           <pre className="terminal-body">
 <span className="t-kw">const </span><span className="t-var">developer</span> = {'{'}{'\n'}
 {'  '}<span className="t-key">name</span>: <span className="t-str">"Abhilash Francis"</span>,{'\n'}
-{'  '}<span className="t-key">role</span>: <span className="t-str">"Front-End Developer"</span>,{'\n'}
+{'  '}<span className="t-key">role</span>: <span className="t-str">"Senior Frontend Engineer"</span>,{'\n'}
 {'  '}<span className="t-key">location</span>: <span className="t-str">"Kochi, Kerala 🇮🇳"</span>,{'\n'}
-{'  '}<span className="t-key">experience</span>: <span className="t-num">4</span>, <span className="t-comment">{'// years'}</span>{'\n'}
+{'  '}<span className="t-key">experience</span>: <span className="t-num">5</span>, <span className="t-comment">{'// years'}</span>{'\n'}
 {'  '}<span className="t-key">stack</span>: [{'\n'}
 {'    '}<span className="t-str">"React.js"</span>,{'\n'}
 {'    '}<span className="t-str">"Next.js"</span>,{'\n'}
 {'    '}<span className="t-str">"TypeScript"</span>,{'\n'}
-{'    '}<span className="t-str">"MUI"</span>,{'\n'}
+{'    '}<span className="t-str">"NestJS"</span>,{'\n'}
+{'    '}<span className="t-str">"MySQL"</span>,{'\n'}
 {'  '}],{'\n'}
-{'  '}<span className="t-key">available</span>: <span className="t-bool">true</span>,{'\n'}
+{'  '}<span className="t-key">openToRemote</span>: <span className="t-bool">true</span>,{'\n'}
 {'}'};</pre>
         </div>
       </div>
